@@ -1,0 +1,88 @@
+html {
+    scroll-behavior: smooth;
+}
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f8fbff;
+}
+
+/*  HEADER  */
+.home-header {
+    text-align: center;
+    padding: 5rem 1rem;
+    background: linear-gradient(135deg, #b3e5fc, #81d4fa, #4fc3f7);
+    color: #034a63;
+    border-radius: 0 0 20px 20px;
+}
+
+.home-header h1 {
+    font-size: 2.6rem;
+    margin-bottom: 0.5rem;
+}
+
+.home-header p {
+    font-size: 1.1rem;
+    margin-top: 0.5rem;
+}
+
+/*  FEATURES  */
+.features {
+    text-align: center;
+    padding: 4rem 4rem;
+}
+
+.cards {
+    max-width: 1000px;
+    margin: auto;
+    display: grid;
+    gap: 4rem;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    
+}
+
+
+/* CARD BOX  */
+.card-box {
+    background: white;
+    padding: 2rem 1rem;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    border-left: 6px solid #17a2b8;
+}
+
+.card-box:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.card-box h3 {
+    margin: 0;
+    font-size: 1.4rem;
+    color: #117a8b;
+}
+
+/*  ABOUT SECTION */
+.about {
+    background: #eef6ff;
+    padding: 3rem 1rem;
+    text-align: center;
+    margin-top: 3rem;
+    border-top: 3px solid #bde4ff;
+}
+
+.about h2 {
+    font-size: 2rem;
+    color: #0a5a75;
+    margin-bottom: 1rem;
+}
+
+.about p {
+    max-width: 900px;
+    margin: auto;
+    font-size: 1.1rem;
+    line-height: 1.7rem;
+    color: #333;
+}

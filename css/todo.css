@@ -1,0 +1,112 @@
+.todo-container {
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: rgb(176, 226, 241);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    color: #333;
+}
+.todo-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #433570;
+    text-shadow: 1px 1px 2px #000;
+}
+
+/* Carte de la todo list */
+.todo-card {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Formulaire */
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.input-group input {
+    flex: 1;
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.input-group button {
+    padding: 8px 16px;
+    background-color: rgb(176, 226, 241);
+    color: #433570;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.input-group button:hover {
+    background-color: #a6cae5;
+}
+/* Erreur */
+#taskError {
+    color: rgb(55, 6, 6);
+    font-size: 1rem;
+}
+
+/* Task filters */
+.task-filters {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.task-filters button {
+    padding: 5px 10px;
+    border: 1px solid #333;
+    border:none;
+    border-radius: 6px;
+    background-color: rgb(176, 226, 241);
+    cursor: pointer;
+}
+
+.task-filters button:hover {
+     background-color: #a6cae5;
+}
+
+/* Task list */
+#taskList {
+    list-style-type: none;
+    padding: 0;
+}
+
+#taskList li {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Task summary */
+.task-summary {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+    font-size: 0.85rem;
+}
+
+.task-summary button {
+    padding: 5px 10px;
+    background-color: #4e0e15;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.task-summary button:hover {
+    background-color: #841c26;
+}

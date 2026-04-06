@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dev To-Do List</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/todo.css">
+</head>
+<body>
+
+    <!--NAVBAR-->
+    <nav class="navbar navbar-expand navbar-dark custom-nav bg-info">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">Go back Home</a>
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a href="expenses.html" class="nav-link active">Expenses</a></li>
+            </ul>
+        </div>
+    </div>
+  </nav>
+
+    <!-- Container-->
+    <section class="todo-container">
+        <h2>My Dev To-Do List</h2>
+
+        <div class="todo-card">
+
+            <!-- Formulaire -->
+            <div class="input-group">
+                <input type="text" id="taskInput" placeholder="Enter new task...">
+                <button id="addTaskBtn">Add Task</button>
+            </div>
+
+            <p id="taskError"></p>
+
+            <!-- Filter Les Task-->
+            <div class="task-filters">
+                <button id="filterAll">All</button>
+                <button id="filterActive">Active</button>
+                <button id="filterCompleted">Completed</button>
+            </div>
+
+            <!--List des Task-->
+            <ul id="taskList"></ul>
+
+            <!-- Task Summary -->
+            <div class="task-summary">
+                <span id="tasksLeft">0 tasks left</span>
+                <button id="clearCompleted">Clear Completed</button>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="../js/todo.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
